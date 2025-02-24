@@ -12,7 +12,7 @@ export const SimpleMessageChatItem: FC<SimpleMessageChatItemProps> = ({
 }) => {
   return (
     <BaseChatItem>
-      <div className={'text-textColor'}>
+      <div className="text-textColor">
         <MarkDownRenderer content={props.text} />
       </div>
     </BaseChatItem>
