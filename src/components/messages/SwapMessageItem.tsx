@@ -155,7 +155,7 @@ export const SwapChatItem: FC<SwapChatItemProps> = ({ props }) => {
             </div>
             <div className="flex flex-col">
               <span className="text-bodydark2 text-sm">To</span>
-              <span className="font-medium text-secText">{outputToken}</span>
+            <span className="font-medium text-secText">{props.data.output_amount} {outputToken}</span>
             </div>
           </div>
           
